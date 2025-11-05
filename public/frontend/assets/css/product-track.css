@@ -1,0 +1,492 @@
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    #wsus__breadcrumb {
+        background: transparent;
+        padding: 20px 0;
+    }
+
+    .wsus_breadcrumb_overlay {
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        padding: 15px 25px;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    #wsus__breadcrumb h4 {
+        color: white;
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0;
+        text-transform: capitalize;
+    }
+
+    #wsus__breadcrumb ul {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 0 0;
+    }
+
+    #wsus__breadcrumb ul li {
+        color: rgba(255,255,255,0.8);
+        font-size: 14px;
+    }
+
+    #wsus__breadcrumb ul li a {
+        color: rgba(255,255,255,0.9);
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+    #wsus__breadcrumb ul li a:hover {
+        color: #ffd700;
+    }
+
+    #wsus__breadcrumb ul li::after {
+        content: '>';
+        margin-left: 10px;
+        color: rgba(255,255,255,0.5);
+    }
+
+    #wsus__breadcrumb ul li:last-child::after {
+        display: none;
+    }
+
+    #wsus__login_register {
+        padding: 40px 0 80px;
+        background: transparent;
+    }
+
+    .wsus__track_area {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    /* Modern Tracking Form */
+    .tack_form {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        margin-bottom: 40px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .tack_form::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #667eea, #764ba2, #667eea);
+        background-size: 200% 100%;
+        animation: gradient-slide 3s linear infinite;
+    }
+
+    @keyframes gradient-slide {
+        0% { background-position: 0% 0%; }
+        100% { background-position: 200% 0%; }
+    }
+
+    .tack_form h4 {
+        font-size: 32px;
+        font-weight: 700;
+        color: #2c3e50;
+        margin-bottom: 10px;
+        text-transform: capitalize;
+    }
+
+    .tack_form p {
+        color: #6c757d;
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .wsus__track_input {
+        margin-bottom: 30px;
+        text-align: left;
+    }
+
+    .wsus__track_input label {
+        color: #495057;
+        font-weight: 600;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .wsus__track_input input {
+        width: 100%;
+        padding: 15px 20px;
+        border: 2px solid #e9ecef;
+        border-radius: 12px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        background: #f8f9fa;
+        font-family: 'Courier New', monospace;
+        letter-spacing: 1px;
+    }
+
+    .wsus__track_input input:focus {
+        outline: none;
+        border-color: #667eea;
+        background: white;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .common_btn {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        padding: 15px 40px;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .common_btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        color: white;
+        text-decoration: none;
+    }
+
+    /* Order Details Header */
+    .wsus__track_header {
+        background: white;
+        border-radius: 20px;
+        padding: 30px;
+        margin-bottom: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .wsus__track_header_single {
+        text-align: center;
+        padding: 20px;
+        border-right: 1px solid #e9ecef;
+        position: relative;
+    }
+
+    .wsus__track_header_single.border_none {
+        border-right: none;
+    }
+
+    .wsus__track_header_single h5 {
+        color: #6c757d;
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 10px;
+    }
+
+    .wsus__track_header_single p {
+        color: #2c3e50;
+        font-size: 18px;
+        font-weight: 700;
+        margin: 0;
+    }
+
+    /* Modern Progress Tracker */
+    .progress-container {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        margin-bottom: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .modern-progress {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+        margin: 40px 0;
+    }
+
+    .modern-progress::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: #e9ecef;
+        transform: translateY(-50%);
+        z-index: 1;
+    }
+
+    .modern-progress.completed::before {
+        background: linear-gradient(90deg, #4CAF50 0%, #45a049 100%);
+    }
+
+    .progress-step {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        z-index: 2;
+        flex: 1;
+        max-width: 150px;
+    }
+
+    .step-icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #e9ecef;
+        color: #6c757d;
+        font-size: 24px;
+        margin-bottom: 15px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .step-icon.completed {
+        background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+        color: white;
+        animation: pulse 2s infinite;
+    }
+
+    .step-icon.active {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        animation: bounce 1s infinite;
+    }
+
+    .step-icon.canceled {
+        background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+        color: white;
+    }
+
+    @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+    }
+
+    @keyframes bounce {
+        0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+        40% { transform: translateY(-10px); }
+        60% { transform: translateY(-5px); }
+    }
+
+    .step-title {
+        font-size: 14px;
+        font-weight: 600;
+        color: #2c3e50;
+        text-align: center;
+        margin-bottom: 5px;
+        text-transform: capitalize;
+    }
+
+    .step-subtitle {
+        font-size: 12px;
+        color: #6c757d;
+        text-align: center;
+    }
+
+    .step-time {
+        font-size: 11px;
+        color: #4CAF50;
+        text-align: center;
+        margin-top: 5px;
+        font-weight: 500;
+    }
+
+    /* Status Badge */
+    .status-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: capitalize;
+    }
+
+    .status-badge.pending {
+        background: rgba(255, 193, 7, 0.1);
+        color: #ff6b0d;
+        border: 1px solid rgba(255, 193, 7, 0.3);
+    }
+
+    .status-badge.processing {
+        background: rgba(23, 162, 184, 0.1);
+        color: #17a2b8;
+        border: 1px solid rgba(23, 162, 184, 0.3);
+    }
+
+    .status-badge.shipped {
+        background: rgba(102, 126, 234, 0.1);
+        color: #667eea;
+        border: 1px solid rgba(102, 126, 234, 0.3);
+    }
+
+    .status-badge.delivered {
+        background: rgba(76, 175, 80, 0.1);
+        color: #4CAF50;
+        border: 1px solid rgba(76, 175, 80, 0.3);
+    }
+
+    .status-badge.canceled {
+        background: rgba(231, 76, 60, 0.1);
+        color: #e74c3c;
+        border: 1px solid rgba(231, 76, 60, 0.3);
+    }
+
+    /* Action Buttons */
+    .action-section {
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .btn-group {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .btn-secondary {
+        background: white;
+        color: #667eea;
+        border: 2px solid #667eea;
+        padding: 12px 30px;
+        border-radius: 12px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .btn-secondary:hover {
+        background: #667eea;
+        color: white;
+        text-decoration: none;
+        transform: translateY(-2px);
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 768px) {
+        .tack_form {
+            padding: 30px 20px;
+            margin: 20px;
+        }
+
+        .wsus__track_header {
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .wsus__track_header_single {
+            border-right: none;
+            border-bottom: 1px solid #e9ecef;
+            padding: 15px 10px;
+        }
+
+        .wsus__track_header_single:last-child {
+            border-bottom: none;
+        }
+
+        .progress-container {
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .modern-progress {
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .modern-progress::before {
+            display: none;
+        }
+
+        .progress-step::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            width: 2px;
+            height: 30px;
+            background: #e9ecef;
+            transform: translateX(-50%);
+        }
+
+        .progress-step:last-child::after {
+            display: none;
+        }
+
+        .step-icon {
+            width: 80px;
+            height: 80px;
+            font-size: 28px;
+        }
+
+        .btn-group {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    /* Animation for page load */
+    .fade-in {
+        animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Loading spinner */
+    .loading-spinner {
+        width: 40px;
+        height: 40px;
+        border: 4px solid #f3f3f3;
+        border-top: 4px solid #667eea;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: 20px auto;
+    }
+
+    @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
